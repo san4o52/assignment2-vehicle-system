@@ -1,4 +1,4 @@
-﻿/** Independent driver objects may be shared by multiple vehicles (aggregation). */
+/** Independent driver objects may be shared by multiple vehicles (aggregation). */
 public class Driver {
     private final String name;
     private final String licenseNumber;
