@@ -44,7 +44,7 @@ javac -d out src/*.java
 java -cp out Main
 ```
 
-Screenshot of the program output: [`docs/screenshots/program-output.png`](docs/screenshots/program-output.png). The captured text output is also available at [`docs/screenshots/program-output.txt`](docs/screenshots/program-output.txt).
+Formatted preview of the program output: [`docs/screenshots/program-output.png`](docs/screenshots/program-output.png). The captured text output is also available at [`docs/screenshots/program-output.txt`](docs/screenshots/program-output.txt). Replace the preview with a screenshot from the IDE terminal before submission if the instructor requires a real screen capture.
 
 ## Reflection
 
