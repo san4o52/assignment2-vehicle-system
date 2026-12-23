@@ -1,0 +1,15 @@
+=== Vehicle Management System ===
+Car engine started with the ignition key.
+Car: Toyota Camry (2022), 4 doors, Petrol
+Car engine stopped.
+Assigned Driver: Oralbay Sanzhar | License: BDA-2601-DL-01
+
+Motorcycle engine started with the starter button.
+Motorcycle: Honda CB500 (2021), sidecar: no
+Motorcycle engine stopped.
+Assigned Driver: Oralbay Sanzhar | License: BDA-2601-DL-01
+
+Truck diesel engine started.
+Truck: Volvo FH (2020), 18,0-ton capacity, 3 axles
+Truck engine stopped.
+Assigned Driver: Aigerim Nur | License: BDA-2601-DL-02
