@@ -12,7 +12,7 @@ This console application models a small vehicle fleet. It demonstrates abstracti
 
 `Vehicle` is an abstract superclass. Its private, final `brand` and `year` fields hold shared vehicle data. It declares abstract `startEngine()` and `stopEngine()` methods, and provides `displayInfo()` as a concrete method. `Car`, `Motorcycle`, and `Truck` directly extend `Vehicle`, call `super(brand, year, driver)` in their constructors, and override the engine methods and information display to provide type-specific behavior.
 
-`Main` stores all three concrete objects in a `Vehicle[]` and calls their methods in a loop. The JVM selects each override at runtime, demonstrating polymorphism. Each vehicle holds a `Driver` reference. A driver is an independent object that may be shared by more than one vehicle, demonstrating aggregation. The vehicle's reference is initialized in its constructor and can later be changed with `setDriver`; null is handled safely when displaying driver details.
+`Main` stores all three concrete objects in a `Vehicle[]` and calls their methods in a loop. The JVM selects each override at runtime, demonstrating polymorphism. Each vehicle holds a `Driver` reference. A driver is created independently and may be shared by more than one vehicle, so this relationship is aggregation as described in Lecture 3. The assignment handout calls the same relationship composition while also requiring shared drivers; those requirements conflict because composition means the part belongs to one whole. The demo assigns a driver to every vehicle, and null is handled safely if a vehicle is later unassigned.
 
 Fields are private to protect object state. `Vehicle`'s constructor is protected so subclasses can initialize the shared state. Public methods provide the intended interface. Constructors validate required values, and `super(...)` performs constructor chaining.
 
@@ -43,7 +43,7 @@ The class diagram summarizes inheritance, the optional driver association, and t
 
 ## Compile and run
 
-From the `Assignment2` directory, run:
+From the repository root, run:
 
 ```bash
 javac -d out src/*.java
