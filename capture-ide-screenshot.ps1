@@ -12,7 +12,7 @@ public static class ScreenshotWindow {
 
 $windowHandle = [ScreenshotWindow]::GetForegroundWindow()
 if ($windowHandle -eq [IntPtr]::Zero) {
-    throw 'No foreground window is available. Bring IntelliJ IDEA to the front and try again.'
+    throw 'No foreground window is available. Bring the PowerShell window to the front and try again.'
 }
 
 $rect = New-Object ScreenshotWindow+RECT
@@ -32,7 +32,7 @@ $graphics = [System.Drawing.Graphics]::FromImage($bitmap)
 try {
     $graphics.CopyFromScreen($rect.Left, $rect.Top, 0, 0, $bitmap.Size)
     $bitmap.Save($outputPath, [System.Drawing.Imaging.ImageFormat]::Png)
-    Write-Output "Saved IntelliJ window capture to $outputPath"
+    Write-Output "Saved PowerShell window capture to $outputPath"
 }
 finally {
     $graphics.Dispose()

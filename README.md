@@ -44,7 +44,7 @@ javac -d out src/*.java
 java -cp out Main
 ```
 
-The image at [`docs/screenshots/program-output.png`](docs/screenshots/program-output.png) is a formatted preview. To save a real capture of the open IntelliJ IDEA window, keep the program output visible and run `powershell -ExecutionPolicy Bypass -File .\capture-ide-screenshot.ps1` from the project directory. The screenshot will replace the preview. The captured text output is also available at [`docs/screenshots/program-output.txt`](docs/screenshots/program-output.txt).
+The real Windows PowerShell screenshot is available at [`docs/screenshots/program-output.png`](docs/screenshots/program-output.png). To compile and run the project and capture the PowerShell window yourself, open Windows PowerShell in this project directory and run `powershell -ExecutionPolicy Bypass -File .\run-and-capture.ps1`. The captured text output is also available at [`docs/screenshots/program-output.txt`](docs/screenshots/program-output.txt).
 
 ## Reflection
 
