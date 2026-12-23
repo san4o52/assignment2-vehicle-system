@@ -1,8 +1,8 @@
-/** Common abstraction shared by every vehicle in the fleet. */
+﻿/** Common abstraction shared by every vehicle in the fleet. */
 public abstract class Vehicle {
     private final String brand;
     private final int year;
-    private final Engine engine = new Engine();
+    protected final Engine engine = new Engine();
     // Aggregation: the driver exists independently of the vehicle.
     private Driver driver;
 
@@ -27,3 +27,4 @@ public abstract class Vehicle {
         System.out.printf("%s (%d)%n", brand, year);
     }
 }
+

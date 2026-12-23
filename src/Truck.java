@@ -1,3 +1,4 @@
+﻿/** A truck with its own details. */
 public class Truck extends Vehicle {
     private final double capacity;
     private final int numAxles;
@@ -10,10 +11,11 @@ public class Truck extends Vehicle {
         this.numAxles = numAxles;
     }
 
-    @Override public void startEngine() { System.out.println("Truck diesel engine started."); }
-    @Override public void stopEngine() { System.out.println("Truck engine stopped."); }
+    @Override public void startEngine() { engine.start(); System.out.println("Truck diesel engine started."); }
+    @Override public void stopEngine() { engine.stop(); System.out.println("Truck engine stopped."); }
     @Override public void displayInfo() {
         super.displayInfo();
         System.out.printf(java.util.Locale.US, "Truck: %.1f-ton capacity, %d axles%n", capacity, numAxles);
     }
 }
+

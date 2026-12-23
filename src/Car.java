@@ -1,3 +1,4 @@
+﻿/** A car with its own details. */
 public class Car extends Vehicle {
     private final int doors;
     private final String fuelType;
@@ -10,10 +11,11 @@ public class Car extends Vehicle {
         this.fuelType = fuelType;
     }
 
-    @Override public void startEngine() { System.out.println("Car engine started with the ignition key."); }
-    @Override public void stopEngine() { System.out.println("Car engine stopped."); }
+    @Override public void startEngine() { engine.start(); System.out.println("Car engine started with the ignition key."); }
+    @Override public void stopEngine() { engine.stop(); System.out.println("Car engine stopped."); }
     @Override public void displayInfo() {
         super.displayInfo();
         System.out.printf("Car: %d doors, %s%n", doors, fuelType);
     }
 }
+
