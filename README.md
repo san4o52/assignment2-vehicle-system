@@ -44,7 +44,7 @@ javac -d out src/*.java
 java -cp out Main
 ```
 
-Formatted preview of the program output: [`docs/screenshots/program-output.png`](docs/screenshots/program-output.png). The captured text output is also available at [`docs/screenshots/program-output.txt`](docs/screenshots/program-output.txt). Replace the preview with a screenshot from the IDE terminal before submission if the instructor requires a real screen capture.
+The image at [`docs/screenshots/program-output.png`](docs/screenshots/program-output.png) is a formatted preview. To save a real capture of the open IntelliJ IDEA window, keep the program output visible and run `powershell -ExecutionPolicy Bypass -File .\capture-ide-screenshot.ps1` from the project directory. The screenshot will replace the preview. The captured text output is also available at [`docs/screenshots/program-output.txt`](docs/screenshots/program-output.txt).
 
 ## Reflection
 
