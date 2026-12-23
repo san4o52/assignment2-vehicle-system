@@ -1,4 +1,4 @@
-﻿/** Common abstraction shared by every vehicle in the fleet. */
+/** Common abstraction shared by every vehicle in the fleet. */
 public abstract class Vehicle {
     private final String brand;
     private final int year;

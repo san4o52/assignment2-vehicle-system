@@ -1,4 +1,4 @@
-﻿/** A car with its own details. */
+/** A car with its own details. */
 public class Car extends Vehicle {
     private final int doors;
     private final String fuelType;

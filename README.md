@@ -1,4 +1,4 @@
-﻿# Assignment 2 вЂ” Vehicle Management System
+# Assignment 2 — Vehicle Management System
 
 **Student:** Oralbay Sanzhar  
 **Group:** BDA-2601  

@@ -1,4 +1,4 @@
-﻿/** A truck with its own details. */
+/** A truck with its own details. */
 public class Truck extends Vehicle {
     private final double capacity;
     private final int numAxles;

@@ -1,4 +1,4 @@
-﻿/** A motorcycle with its own details. */
+/** A motorcycle with its own details. */
 public class Motorcycle extends Vehicle {
     private final boolean hasSidecar;
 

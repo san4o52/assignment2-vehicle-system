@@ -1,4 +1,4 @@
-﻿/** A small engine owned by one vehicle. */
+/** A small engine owned by one vehicle. */
 public class Engine {
     private boolean running;
     public void start() { running = true; }
