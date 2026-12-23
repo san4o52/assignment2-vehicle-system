@@ -2,8 +2,8 @@ public class Truck extends Vehicle {
     private final double capacity;
     private final int numAxles;
 
-    public Truck(String brand, int year, double capacity, int numAxles, Driver driver) {
-        super(brand, year, driver);
+    public Truck(String brand, int year, double capacity, int numAxles) {
+        super(brand, year);
         if (capacity <= 0) throw new IllegalArgumentException("Capacity must be positive.");
         if (numAxles < 2) throw new IllegalArgumentException("A truck must have at least two axles.");
         this.capacity = capacity;
@@ -13,6 +13,7 @@ public class Truck extends Vehicle {
     @Override public void startEngine() { System.out.println("Truck diesel engine started."); }
     @Override public void stopEngine() { System.out.println("Truck engine stopped."); }
     @Override public void displayInfo() {
-        System.out.printf("Truck: %s (%d), %.1f-ton capacity, %d axles%n", getBrand(), getYear(), capacity, numAxles);
+        super.displayInfo();
+        System.out.printf(java.util.Locale.US, "Truck: %.1f-ton capacity, %d axles%n", capacity, numAxles);
     }
 }

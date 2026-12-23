@@ -2,15 +2,15 @@
 public abstract class Vehicle {
     private final String brand;
     private final int year;
-    // A vehicle owns its Driver association as part of this model.
+    private final Engine engine = new Engine();
+    // Aggregation: the driver exists independently of the vehicle.
     private Driver driver;
 
-    protected Vehicle(String brand, int year, Driver driver) {
+    protected Vehicle(String brand, int year) {
         if (brand == null || brand.isBlank()) throw new IllegalArgumentException("Brand cannot be blank.");
         if (year < 1886) throw new IllegalArgumentException("Year must be 1886 or later.");
         this.brand = brand;
         this.year = year;
-        this.driver = driver;
     }
 
     public final String getBrand() { return brand; }

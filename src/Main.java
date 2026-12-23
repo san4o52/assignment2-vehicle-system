@@ -4,10 +4,14 @@ public class Main {
         Driver aigerim = new Driver("Aigerim Nur", "BDA-2601-DL-02");
 
         Vehicle[] vehicles = {
-            new Car("Toyota Camry", 2022, 4, "Petrol", sanzhar),
-            new Motorcycle("Honda CB500", 2021, false, sanzhar),
-            new Truck("Volvo FH", 2020, 18.0, 3, aigerim)
+            new Car("Toyota Camry", 2022, 4, "Petrol"),
+            new Motorcycle("Honda CB500", 2021, false),
+            new Truck("Volvo FH", 2020, 18.0, 3)
         };
+
+        vehicles[0].setDriver(sanzhar);
+        vehicles[1].setDriver(sanzhar);
+        vehicles[2].setDriver(aigerim);
 
         System.out.println("=== Vehicle Management System ===");
         for (Vehicle vehicle : vehicles) {
