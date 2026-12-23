@@ -30,6 +30,7 @@ Assignment2/
 ├── docs/
 │   └── screenshots/
 │       ├── program-output.png
+│       ├── idea-with-output.png
 │       └── program-output.txt
 ├── .gitignore
 └── README.md
@@ -44,7 +45,7 @@ javac -d out src/*.java
 java -cp out Main
 ```
 
-The real Windows PowerShell screenshot is available at [`docs/screenshots/program-output.png`](docs/screenshots/program-output.png). To compile and run the project and capture the PowerShell window yourself, open Windows PowerShell in this project directory and run `powershell -ExecutionPolicy Bypass -File .\run-and-capture.ps1`. The captured text output is also available at [`docs/screenshots/program-output.txt`](docs/screenshots/program-output.txt).
+The close-up PowerShell output screenshot is [`docs/screenshots/program-output.png`](docs/screenshots/program-output.png), with the full IDEA context at [`docs/screenshots/idea-with-output.png`](docs/screenshots/idea-with-output.png). To compile and run the project and recreate both screenshots, open the project in IntelliJ IDEA, show its Windows PowerShell terminal, and run `powershell -ExecutionPolicy Bypass -File .\run-and-capture.ps1`. The captured text output is also available at [`docs/screenshots/program-output.txt`](docs/screenshots/program-output.txt).
 
 ## Reflection
 
