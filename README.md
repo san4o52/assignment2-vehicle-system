@@ -19,20 +19,27 @@ Fields are private to protect object state. `Vehicle`'s constructor is protected
 ## Project structure
 
 ```text
-Assignment2/
-├── src/
-│   ├── Vehicle.java
-│   ├── Car.java
-│   ├── Motorcycle.java
-│   ├── Truck.java
-│   ├── Driver.java
-│   └── Main.java
-├── docs/
-│   └── screenshots/
-│       ├── program-output.png
-├── .gitignore
-└── README.md
+assignment2-vehicle-system/
+|-- src/
+|   |-- Vehicle.java
+|   |-- Car.java
+|   |-- Motorcycle.java
+|   |-- Truck.java
+|   |-- Driver.java
+|   `-- Main.java
+|-- docs/
+|   `-- screenshots/
+|       |-- uml-diagram.png
+|       `-- program-output.png
+|-- README.md
+`-- .gitignore
 ```
+
+## UML diagram
+
+The class diagram summarizes inheritance, the optional driver association, and the classes' main fields and methods.
+
+![UML class diagram](docs/screenshots/uml-diagram.png)
 
 ## Compile and run
 
